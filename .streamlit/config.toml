@@ -1,0 +1,9 @@
+[theme]
+base = "dark"
+primaryColor = "#338ced"
+
+[server]
+maxUploadSize = 100
+
+[browser]
+gatherUsageStats = false
